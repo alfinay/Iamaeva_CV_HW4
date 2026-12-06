@@ -1,0 +1,16 @@
+{
+  "valid_pixels": 16320,
+  "coverage_pct": 100.0,
+  "bad2_pct": 0.0,
+  "rmse_px": 0.008288212712973177,
+  "case": "case2",
+  "num_disparities": 32,
+  "block_size": 5,
+  "P1": 600,
+  "P2": 2400,
+  "rectified_gt_warp_mae": 0.0,
+  "roi_coverage_pct": 100.0,
+  "roi_gt_mean_m": 5.200000000000001,
+  "roi_estimate_mean_m": 5.199632243463761,
+  "roi_depth_mae_m": 0.00036775653623965105
+}
